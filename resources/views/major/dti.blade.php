@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Major: DTI wow wow wow</h1>
+    <hr>
+    <?php echo '<h1><br><br>^_^</h1>' ?>
+    <?= '<h1><br><br>T_T</h1>' ?>
+</body>
+
+</html>
